@@ -1,0 +1,59 @@
+.job-add-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+  }
+  
+  .job-add-map {
+    width: 100%;
+    height: 50%;
+  }
+  
+  .job-add-form-center {
+    width: 60%;
+    height: auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-top: 20px;
+  }
+  
+  .job-add-label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+
+  }
+  
+  .job-add-input {
+    width: 100%;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  job-add-button {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: auto;
+  }
+
+  .job-add-icon {
+    position: absolute;
+    top: 69%;
+    transform: translateY(50%);
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+  }
+  .job-add-location-container {
+    position: relative;
+  }
+  
+  

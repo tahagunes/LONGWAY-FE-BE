@@ -1,0 +1,93 @@
+html{
+    margin: 0;
+    padding: 0;
+}
+
+.register-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 40px;
+    font-size: 3em;
+    font-weight: bold;
+}
+
+.switch {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.switch label {
+    font-size: 1.3em;
+    font-weight: 600;
+}
+
+button {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 12px 24px;
+    margin: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1em;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+button:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.5);
+}
+
+.register-content {
+    width: 100%;
+    max-width: 600px;
+    margin-top: 20px;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+    body {
+        font-size: 16px;
+    }
+
+    h1 {
+        font-size: 2.5em;
+        margin-bottom: 30px;
+    }
+
+    .switch {
+        flex-direction: column; /* Stack switch elements on mobile */
+    }
+
+    button {
+        font-size: 1em;
+        padding: 10px 20px;
+        margin: 10px 0; /* Adjust button margin for stacked layout */
+    }
+
+    .register-content {
+        max-width: 90%;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 2em;
+        margin-bottom: 20px;
+    }
+
+    .switch label {
+        font-size: 1.2em;
+    }
+}

@@ -1,0 +1,1 @@
+assets/: Görsel dosyalar, stil dosyaları gibi statik kaynaklar.

@@ -1,0 +1,1 @@
+components/: React bileşenlerinin yer aldığı klasör.

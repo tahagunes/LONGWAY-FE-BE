@@ -1,0 +1,89 @@
+html {
+  margin: 0;
+  padding: 0;
+}
+
+.center-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 75vh;
+  background-color: #f2f2f2;
+  border: 1px solid black;
+}
+
+.form-container {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-label {
+  display: inline-block;
+  width: 100px;
+}
+
+.form-input {
+  padding: 8px;
+  width: 200px;
+}
+
+.form-button {
+  margin-right: 10px;
+}
+
+.login-page {
+  position: relative;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 80%;
+  max-width: 400px;
+  text-align: center;
+}
+
+/* Mobil cihazlar için */
+@media only screen and (max-width: 480px) {
+  .form-container, .modal-content {
+    width: 90%;
+  }
+
+  .form-label {
+    display: block;
+    width: 100%;
+    margin-bottom: 5px;
+  }
+
+  .form-input {
+    width: 100%;
+  }
+}
+
+/* Tablet cihazlar için */
+@media only screen and (min-width: 481px) and (max-width: 768px) {
+  .form-container, .modal-content {
+    width: 85%;
+  }
+}

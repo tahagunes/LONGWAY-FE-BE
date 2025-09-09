@@ -1,0 +1,59 @@
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 30px;
+}
+
+.switch input {
+  display: none;
+}
+
+.slider {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #2196F3;  /* Mavi arkaplan */
+  border-radius: 20px;
+  transition: 0.4s;
+  cursor: pointer;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  left: 2px;
+  bottom: 2px;
+  background-color: white;  /* Beyaz top */
+  border-radius: 50%;
+  transition: 0.4s;
+}
+
+input:checked + .slider:before {
+  transform: translateX(30px);
+}
+
+/* Responsive tasarım için ek özellikler */
+@media (max-width: 768px) {
+  .switch {
+      width: 50px;
+      height: 25px;
+  }
+
+  .slider {
+      border-radius: 15px;
+  }
+
+  .slider:before {
+      height: 21px;
+      width: 21px;
+  }
+
+  input:checked + .slider:before {
+      transform: translateX(25px);
+  }
+}

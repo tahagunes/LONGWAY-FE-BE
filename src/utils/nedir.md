@@ -1,0 +1,1 @@
+utils/: Yardımcı fonksiyonlar, API çağrıları gibi işlemler için dosyalar.

@@ -1,0 +1,35 @@
+.home-container {
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 75vh;
+}
+
+.home-content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+}
+
+/* Mobil cihazlar için stil tanımlamaları (genellikle 480px'ye kadar olan ekran boyutları için) */
+@media only screen and (max-width: 480px) {
+  .home-content {
+    font-size: 18px;
+  }
+}
+
+/* Tablet cihazlar için stil tanımlamaları (481px ile 768px arasında olan ekran boyutları için) */
+@media only screen and (min-width: 481px) and (max-width: 768px) {
+  .home-content {
+    font-size: 20px;
+  }
+}
+
+/* Masaüstü cihazlar için stil tanımlamaları (769px ve üzeri ekran boyutları için) */
+@media only screen and (min-width: 769px) {
+  .home-content {
+    font-size: 24px;
+  }
+}
